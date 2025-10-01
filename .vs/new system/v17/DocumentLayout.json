@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|c:\\users\\hp\\source\\repos\\employee_management_system\\new system\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|solutionrelative:new system\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|solutionrelative:new system\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|solutionrelative:new system\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\addinf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|solutionrelative:new system\\addinf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\selecting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|solutionrelative:new system\\selecting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|solutionrelative:new system\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|solutionrelative:new system\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\selecting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|solutionrelative:new system\\selecting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|solutionrelative:new system\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\addinf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33A9100A-E482-4F56-8448-880DF266687D}|new system\\new system.csproj|solutionrelative:new system\\addinf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "view.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\view.cs",
+              "RelativeDocumentMoniker": "new system\\view.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\view.cs",
+              "RelativeToolTip": "new system\\view.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADAAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-10T06:51:14.454Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "addinf.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\addinf.cs",
+              "RelativeDocumentMoniker": "new system\\addinf.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\addinf.cs",
+              "RelativeToolTip": "new system\\addinf.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAAAJ0AAACLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T14:59:22.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "selecting.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\selecting.cs",
+              "RelativeDocumentMoniker": "new system\\selecting.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\new system - Copy\\new system\\selecting.cs [Design]",
+              "RelativeToolTip": "..\\new system - Copy\\new system\\selecting.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-08T18:08:04.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "selecting.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\selecting.cs",
+              "RelativeDocumentMoniker": "new system\\selecting.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\selecting.cs",
+              "RelativeToolTip": "new system\\selecting.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-10T06:50:07.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\Main.cs",
+              "RelativeDocumentMoniker": "new system\\Main.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\Main.cs",
+              "RelativeToolTip": "new system\\Main.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAcwEsAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-08T19:06:37.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "view.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\view.cs",
+              "RelativeDocumentMoniker": "new system\\view.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\new system - Copy\\new system\\view.cs [Design]",
+              "RelativeToolTip": "..\\new system - Copy\\new system\\view.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-10T06:39:06.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\Main.cs",
+              "RelativeDocumentMoniker": "new system\\Main.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\new system - Copy\\new system\\Main.cs [Design]",
+              "RelativeToolTip": "..\\new system - Copy\\new system\\Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-08T19:09:21.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\Register.cs",
+              "RelativeDocumentMoniker": "new system\\Register.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\Register.cs",
+              "RelativeToolTip": "new system\\Register.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAhwBQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:14:10.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Register.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\Register.cs",
+              "RelativeDocumentMoniker": "new system\\Register.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\new system - Copy\\new system\\Register.cs [Design]",
+              "RelativeToolTip": "..\\new system - Copy\\new system\\Register.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:06:58.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "addinf.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Employee_Management_System\\new system\\addinf.cs",
+              "RelativeDocumentMoniker": "new system\\addinf.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\new system - Copy\\new system\\addinf.cs [Design]",
+              "RelativeToolTip": "..\\new system - Copy\\new system\\addinf.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T04:19:54.068Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
